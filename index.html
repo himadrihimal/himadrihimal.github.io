@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MATISSE Heatmap</title>
+</head>
+<body style="text-align:center; font-family:Arial;">
+
+<h1>Live MATISSE Heatmap</h1>
+
+<img id="heatmap" src="latest.png" width="500">
+
+<p>Auto-updated from Python</p>
+
+<script>
+setInterval(() => {
+    document.getElementById("heatmap").src =
+    "latest.png?" + new Date().getTime();
+}, 3000);
+</script>
+
+</body>
+</html>
